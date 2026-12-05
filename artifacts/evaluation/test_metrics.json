@@ -1,0 +1,19 @@
+{
+    "Model": "XGBoost",
+    "Test_Records": 42559,
+    "Fraud_Records": 71,
+    "Fraud_Prevalence": 0.0016682722808336662,
+    "PR_AUC_Average_Precision": 0.7906732282295411,
+    "ROC_AUC": 0.9652939288906097,
+    "Accuracy": 0.9994595737681806,
+    "Precision": 0.9,
+    "Recall": 0.7605633802816901,
+    "F1_Score": 0.8244274809160306,
+    "Decision_Threshold": 0.967,
+    "Batch_Inference_Time_Seconds": 0.39191280002705753,
+    "Batch_Throughput_Records_Per_Second": 108593.0339531185,
+    "True_Negatives": 42482,
+    "False_Positives": 6,
+    "False_Negatives": 17,
+    "True_Positives": 54
+}

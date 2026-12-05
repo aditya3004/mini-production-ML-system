@@ -1,0 +1,10 @@
+{
+    "reference_records": 198608,
+    "current_records": 42559,
+    "features_monitored": 30,
+    "psi_threshold": 0.2,
+    "ks_pvalue_threshold": 0.05,
+    "psi_drifted_features": 0,
+    "ks_drifted_features": 1,
+    "monitoring_status": "NO_SIGNIFICANT_PSI_DRIFT"
+}

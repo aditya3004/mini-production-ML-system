@@ -1,0 +1,10 @@
+{
+    "selected_model": "XGBoost",
+    "selection_metric": "Validation PR-AUC",
+    "decision_threshold": 0.967,
+    "random_state": 42,
+    "training_records": 198608,
+    "validation_records": 42559,
+    "test_data_used_for_selection": false,
+    "preprocessing": "StandardScaler for Logistic Regression; no scaling for XGBoost"
+}
